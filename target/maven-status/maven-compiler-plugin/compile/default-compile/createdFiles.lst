@@ -1,0 +1,7 @@
+com\test\adbkit\AdbLogUtil.class
+com\test\parser\ExcelCaseParser$1.class
+com\test\parser\ExcelCaseParser.class
+com\test\report\TestReportGenerator.class
+com\test\utils\CommonUtils.class
+com\test\runner\AutoRunner.class
+com\test\CreateExcel.class
